@@ -1,0 +1,15 @@
+nav {
+    background-color: rgb(86, 86, 43, 0.4);
+    width: 100vw;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-top: 20px;
+}
+
+nav .nav-button {
+    color: yellow;
+}
+
+nav button {
+    color: beige;
+}
